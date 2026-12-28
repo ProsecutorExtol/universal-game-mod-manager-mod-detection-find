@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prosecutorextol.github.io/universal-game-mod-manager-mod-detection-find/sitemap.xml
